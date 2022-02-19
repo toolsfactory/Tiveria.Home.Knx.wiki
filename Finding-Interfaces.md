@@ -1,5 +1,3 @@
-# Description
-
 With the `KnxNetIPServerDiscoveryAgent` class, one can search for interfaces in the local IP network that allow communication to the KNX bus via KNXNetIP. Both, KNX Router and KNX Interface are supported. 
 The implementation is based on the KnxNetIP `ExtendedSearchRequest` with its ServiceTypeIdentifier `0x020b`.
 
@@ -34,7 +32,7 @@ private void Finder_ServerResponded(object? sender, ServerRespondedEventArgs e)
 }
 ```
 
-## Advanced search scnearios
+## Advanced search scenarios
 
 For advanced search scenarios,  see the addtional variants od the `DiscoverAsync`methods in [KnxNetIPServerDiscoveryAgent](https://github.com/toolsfactory/Tiveria.Home.Knx/blob/main/docs/Tiveria.Home.Knx.IP.Connections/KnxNetIPServerDiscoveryAgent.md)
 
