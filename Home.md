@@ -14,5 +14,5 @@ Api documentation can be found in the [docs folder](https://github.com/toolsfact
 ## The basics
 Before using the libs, first read the following pages:
 * [Finding Interfaces](Finding-Interfaces)
-* [IP Connections](IP-Connections.md)
+* [IP Connections](IP-Connections)
 
