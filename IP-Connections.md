@@ -7,7 +7,7 @@ The `TunnelingConnection` class is used to establish a tunneling connection the 
 
 ### Configuration
 
-To configure the connection, the `TunnelingConnectionBuilder` is the prefered method
+To create and configure the connection instance, the `TunnelingConnectionBuilder` is the prefered method
 ```csharp
 var connection = new TunnelingConnectionBuilder(LocalIPAddress, GatewayIPAddress)
 	.WithSendRepeats(3)
@@ -20,7 +20,7 @@ After the connection instance has been created, you can connect to the Knx bus v
 ```csharp
 await connection.ConnectAsync();
 ```
-In case the connection could not be established, a `KnxConnectionErrorException` is thrown.
+In case the connection could not be established, a `KnxConnectionException` is thrown.
 
 ## Router Connection
 
@@ -37,7 +37,7 @@ After the connection instance has been created, you can connect to the Knx bus v
 ```csharp
 await connection.ConnectAsync();
 ```
-In case the connection could not be established, a `KnxConnectionErrorException` is thrown.
+In case the connection could not be established, a `KnxConnectionException` is thrown.
 
 
 ## Common events and methods
