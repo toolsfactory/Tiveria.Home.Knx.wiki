@@ -12,12 +12,11 @@ With the `KnxNetIPServerDiscoveryAgent` class, one can search for interfaces in 
 
 a basic search request code snippet would look like this:
 
-```
-            var finder = new KnxNetIPServerDiscoveryAgent();
-            await finder.DiscoverAsync();
-            foreach(var svc in finder.Servers)
-                Console.Writeline($"Local IP: {svc.Key}, )
-
+``` c#
+var finder = new KnxNetIPServerDiscoveryAgent();
+await finder.DiscoverAsync();
+foreach(var svc in finder.Servers)
+    Console.Writeline($"Local IP: {svc.Key}, )
 ```
 
 hello
