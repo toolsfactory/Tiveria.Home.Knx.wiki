@@ -1,4 +1,3 @@
-# Description
 The Tiveria.Home.Knx.IP package supports both tunneling and routing connections. Depending on the scenario and the available Knx Interface you have to choose the right connection class.
 All connection classes implement the [IKnxNetIPConnection](https://github.com/toolsfactory/Tiveria.Home.Knx/blob/main/docs/Tiveria.Home.Knx.IP/IKnxNetIPConnection.md) interface which is derived from the [Tiveria.Home.Knx.IKnxClient](https://github.com/toolsfactory/Tiveria.Home.Knx/blob/main/docs/Tiveria.Home.Knx/IKnxClient.md) interface.
 
