@@ -42,9 +42,3 @@ For advanced search scenarios,  see the addtional variants od the `DiscoverAsync
 await finder.DiscoverInProgrammingModeAsync();
 await finder.DiscoverByMacAsync(new byte[] {0xdc, 0xa6, 0x32, 0xb7, 0x47, 0x1a});
 ```
-
-[Next - Connections][IP Connections]
-
-
-
-
