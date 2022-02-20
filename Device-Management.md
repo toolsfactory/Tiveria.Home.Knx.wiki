@@ -9,7 +9,8 @@ var mngt = new TunnelingManagementClient(Con, IndividualAddress.Parse("1.1.3"));
 await mngt.ConnectAsync();
 ```
 
-### Interacting with the device
+## Interacting with the device
+
 ``` csharp
 var desc = await mngt.ReadDeviceDescriptorAsync();
 Console.WriteLine("* Device Descriptor read: {0}", desc != null ? BitConverter.ToString(desc) : "none");
