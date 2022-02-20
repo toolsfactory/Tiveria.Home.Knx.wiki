@@ -69,6 +69,8 @@ await connection.ConnectAsync();
 var apdu = new Cemi.Apdu(Cemi.ApduType.GroupValue_Write, new byte[] { 0x01 });
 var ctrl1 = new ControlField1();
 var ctrl2 = new ControlField2(groupAddress: true);
+// as we are sending, an apci, we can omit AdditionalFields, the source addess (has to be set to 0.0.0) and tpci
+// Therefore, the simplified constructor can be used
 var cemi = new Cemi.CemiLData(Cemi.MessageCode.LDATA_REQ, GroupAddress.Parse("4/0/0"), ctrl1, ctrl2, apdu);
 
 await connection.SendCemiAsync(cemi);
